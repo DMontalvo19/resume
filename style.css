@@ -1,0 +1,141 @@
+/* Element Selector Used to make comments */
+
+.text-white { 
+    color: rgb(255, 255, 255);
+}
+
+header .container { 
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(255, 242, 231);
+    padding: 10px 10px 10px 10px;
+    justify-content: space-between;
+}
+
+@media (min-width: 740px ){
+header .container { 
+    flex-direction: row;
+}
+
+}
+
+header h1{ 
+    background-color: rgb(255, 242, 231);
+    padding: 10px 50px 0px 0px;
+    font-weight: 800;
+}
+
+header li a { 
+    color: rgb(0, 0, 0);
+    text-decoration-color: rgb(2, 175, 255);
+}
+
+header ul { 
+    display: flex;
+    list-style-type: none;
+    padding: 0px;
+    flex-direction: column;
+}
+
+@media (min-width: 740px ){ 
+header ul { 
+    list-style-type: none;
+    padding: 0px;
+}
+
+}
+
+/* =============== Body ================= */
+
+body {
+    border-top: 5px solid rgb(255, 4, 192);
+    background-color: rgb(255, 242, 231);
+    padding: 0px 20px 20px 20px;
+    margin: 0px 20px 20px 20px; 
+    font-family: sans-serif;
+    font-size: 16px;
+}
+
+@media (min-width: 740px){
+body {
+padding: 0px 20px 00px 20px;
+
+}
+
+}
+
+/* =============== Main ================= */
+
+
+main {
+    border-top: 5px solid rgb(2, 175, 255);
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+@media (min-width: 740px ){
+main { 
+    flex-direction: row;
+}
+}
+ 
+aside { 
+    display: flex;
+    flex-direction: column;
+    background-color:  rgb(255, 242, 231);
+    padding-right: 10px;
+    padding-left: 10px;
+    margin-bottom: 50px;
+   
+}
+
+@media (min-width: 740px ){
+aside { 
+    width: 50%;
+    flex-direction: column;
+    padding-right: 50px;
+    padding-left: 50px;
+    margin-bottom: 50px;
+}
+}
+ 
+
+
+h2{ 
+    font-size: 20px;
+    font-weight: 600; 
+    text-transform: uppercase;
+    margin-bottom: -12px;
+}
+
+h3{ 
+    font-size: 18px;
+    font-weight: 600; 
+    text-transform: uppercase;
+    margin-bottom: -16px;
+}
+
+footer { 
+    background-color: rgb(25, 25, 25);
+    padding: 10px 50px 10px 50px;
+}
+
+ul {
+ul {
+    padding: 0px;
+    list-style-position: inside;
+}
+
+}
+
+/* ======== @media ====== */
+/* 
+0 - 320px 
+320px - 500px 
+500px - 740px 
+740px - 980px
+980px - 1200px
+1200px - ++++ 
+
+*/
